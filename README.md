@@ -45,3 +45,30 @@ O curso aborda desde os fundamentos da linguagem até tópicos avançados de des
 | **12. Generics, Set e Map** | Parametrização de tipos, igualdade (`hashCode`/`equals`) e coleções | A fazer |
 | **13. Programação Funcional** | Expressões Lambda, `Predicate`, `Function`, `Consumer` e `Streams` | A fazer |
 | **14. Acesso a Banco de Dados** | Operações CRUD completas com JDBC e transações | A fazer |
+
+> Legenda de status: **Configurado** · **Em andamento** · **A fazer**
+
+---
+
+## 🗂️ Organização do Repositório
+
+Os exercícios e projetos de cada módulo ficam em pastas próprias, adicionadas conforme o curso avança:
+
+```text
+Curso-Java/
+├── modulo-02-estrutura-sequencial/
+├── modulo-03-estruturas-condicionais/
+├── ...
+└── README.md
+```
+
+## ▶️ Como Executar um Exercício
+
+Com o JDK instalado, qualquer arquivo `.java` isolado pode ser executado direto no terminal (Java 11+):
+
+```bash
+java caminho/para/Programa.java
+```
+
+Ou abra a pasta do projeto no IntelliJ IDEA, Eclipse ou VS Code e execute a classe que contém o método `main`.
+
